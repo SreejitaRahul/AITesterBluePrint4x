@@ -19,15 +19,7 @@ public final class WaitUtils {
     public WebElement waitForElementVisible(WebElement element) {
         return wait.until(ExpectedConditions.visibilityOf(element));
     }
-
-    public WebElement waitForElementPresence(WebElement element) {
-        wait.until(ExpectedConditions.presenceOfElementLocated(
-                (By) ((org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler)
-                        java.lang.reflect.Proxy.getInvocationHandler(element))
-                        .getLocator()));
-        return element;
-    }
-
+     
     public WebElement waitForElementClickable(WebElement element) {
         return wait.until(ExpectedConditions.elementToBeClickable(element));
     }
